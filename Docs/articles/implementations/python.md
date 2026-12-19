@@ -1,5 +1,3 @@
-<div class="article">
-
 # Python
 
 The Python reference implementation of the Steno Encoding is the package `singulink-steno`, imported as `singulink_steno`. It is written in pure Python, with no dependencies, runs on Python 3.9 and later, and passes all test vectors of the specification. Importing it registers the codec `x-steno` with the standard library, so `str.encode` and `bytes.decode` work with the Steno Encoding as with any other codec, and the package's own `open()` reads and writes text files.
@@ -76,5 +74,3 @@ The [README of the Python reference implementation](https://github.com/Singulink
 ## API Reference
 
 The [README of the Python reference implementation](https://github.com/Singulink/Steno/blob/main/Source/python/README.md) documents its API. [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

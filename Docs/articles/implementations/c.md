@@ -1,5 +1,3 @@
-<div class="article">
-
 # C
 
 The C reference implementation of the Steno Encoding is the library `steno`: two files, `steno.h` and `steno.c`, in plain C99. It needs nothing but the C standard library, never allocates memory (the caller provides every buffer), and keeps no global state that it writes. It is made to be compiled into a C or C++ project, such as a SQLite or PostgreSQL extension, an embedded system or a binding for another language. It passes every test vector of the specification.
@@ -161,5 +159,3 @@ The [README of the C reference implementation](https://github.com/Singulink/Sten
 ## API Reference
 
 The C reference implementation is documented in its header, [steno.h](https://github.com/Singulink/Steno/blob/main/Source/c/steno.h). [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

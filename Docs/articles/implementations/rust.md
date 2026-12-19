@@ -1,5 +1,3 @@
-<div class="article">
-
 # Rust
 
 The Rust reference implementation of the Steno Encoding is the crate `singulink-steno`: no dependencies, `no_std` support, and vector code for x86-64 and ARM64 behind the `simd` feature, which is on by default; without it, the crate forbids unsafe code. It passes every test vector of the specification. The crate `singulink-steno-capi` puts a C library over it (see [C Library](#c-library)).
@@ -62,5 +60,3 @@ The [README of the Rust reference implementation](https://github.com/Singulink/S
 ## API Reference
 
 The API reference of the crate `singulink-steno` is on [docs.rs](https://docs.rs/singulink-steno), available once the package is published. The C interface is documented in its header, [steno.h](https://github.com/Singulink/Steno/blob/main/Source/rust/capi/include/steno.h). [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

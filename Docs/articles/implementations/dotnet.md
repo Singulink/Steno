@@ -1,5 +1,3 @@
-<div class="article">
-
 # .NET
 
 The .NET reference implementation of the Steno Encoding is the `Singulink.Steno` package. It targets .NET 10, and its <xref:Singulink.Steno.StenoEncoding> class is a <xref:System.Text.Encoding>, so it works with every .NET API that takes an encoding. Its encoder, decoder and ASCII paths use vector instructions.
@@ -132,5 +130,3 @@ The [README of the .NET reference implementation](https://github.com/Singulink/S
 ## API Reference
 
 The API reference of the .NET reference implementation is generated with this site: the [`Singulink.Steno` namespace](../../api/Singulink.Steno.yml), with every member and its exact guarantees. [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

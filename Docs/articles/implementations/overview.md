@@ -1,5 +1,3 @@
-<div class="article">
-
 # Implementations
 
 The Steno Encoding has seven reference implementations. They encode the same bytes, pass every test vector of the [specification](../reference/specification.md), and each is written for the way its language handles text. Pick yours:
@@ -17,5 +15,3 @@ The Steno Encoding has seven reference implementations. They encode the same byt
 Each page shows how to add the implementation to a project, a first example, what is particular to its language, and its performance. [API References](../../api/index.md) lists where the API reference of each one is, and [Working with Encoded Values](../start/encoded-values.md) shows how each one compares and searches the bytes.
 
 The Steno Encoding is open: anyone may implement it, from the specification and its test vectors. An implementation that passes every vector writes the same bytes as these.
-
-</div>

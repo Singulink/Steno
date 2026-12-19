@@ -1,5 +1,3 @@
-<div class="article">
-
 # Encoding in Pieces with .NET
 
 The encoder and the decoder of the .NET reference implementation take one value in pieces, for code that receives text or bytes a part at a time. Most code does not need them: <xref:Singulink.Steno.StenoEncoding.GetBytes*> and <xref:Singulink.Steno.StenoEncoding.GetString*> take a whole value, and <xref:System.IO.StreamWriter> and <xref:System.IO.StreamReader> use the encoder and the decoder for you.
@@ -69,5 +67,3 @@ The encoder and the decoder are not thread safe. A call that throws leaves them 
 
 - [Storing Steno Values](../start/storing-values.md) - How to integrate the encoding into a store.
 - [Working with Encoded Values](../start/encoded-values.md) - Sorting, prefix and range queries, composite keys and hashing on the bytes.
-
-</div>

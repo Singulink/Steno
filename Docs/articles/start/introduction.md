@@ -1,5 +1,3 @@
-<div class="article">
-
 # Why the Steno Encoding
 
 The Steno Encoding (Steno for short) is a compact encoding of Unicode text whose bytes sort like the text. It was designed to be the ideal per-value compression encoding for databases and key-value stores, which can sort, compare, range-scan and prefix-match Steno bytes as plain bytes, without decoding them. This page makes the case for that use, with the measured numbers.
@@ -106,5 +104,3 @@ The Steno Encoding is built for stored values. For other jobs, other tools are t
 - [Implementations](../implementations/overview.md) - Pick your language and start.
 - [Trade-offs at a Glance](../comparisons/trade-offs.md) - The whole record against UTF-8, UTF-16, SCSU, BOCU-1 and general compressors, with a page for each.
 - [Results at a Glance](../benchmarks/overview.md) - Every measurement.
-
-</div>

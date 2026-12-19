@@ -1,5 +1,3 @@
-<div class="article">
-
 # Steno and General Compressors
 
 **A general compressor and the Steno Encoding (Steno for short) are tools for different jobs, and they combine.** On values of up to 16 characters every compressor measured is larger than Steno, and larger than plain UTF-8; on paragraphs and whole documents the strongest are smaller than Steno, by up to 60% over a group of values. Choose Steno for the values and keys that a store compares and sorts, and a compressor for long documents that are stored and read back whole, or on top of Steno for whole pages.
@@ -45,5 +43,3 @@ The two combine. A store can keep each value in Steno, so that it can compare an
 
 - **Choose Steno when** a store keeps values and keys that it compares, sorts or matches as bytes, and compress the pages or blocks on top of it if long-text size matters too.
 - **Choose a general compressor when** long documents are stored and read back whole, and never compared, sorted or searched as bytes.
-
-</div>

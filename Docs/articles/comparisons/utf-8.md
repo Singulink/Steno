@@ -1,5 +1,3 @@
-<div class="article">
-
 # Steno or UTF-8?
 
 **For stored values, the Steno Encoding (Steno for short) is smaller than UTF-8 over every group of values measured, and in 545 of the 565 sets of values (one language or text at one length of value); UTF-8 is smaller in none. Both keep the order, the prefixes and one encoding per text.** UTF-8 transcodes faster and every system reads it. Choose Steno for the text values and keys that a store keeps and compares; choose UTF-8 for text that you exchange with other systems.
@@ -48,5 +46,3 @@ These follow from the measured sizes; none of them was measured in a database.
 
 - **Choose Steno when** a database or key-value store keeps the text as values or keys and works on them as bytes, above all for text outside Latin script.
 - **Choose UTF-8 when** the text is exchanged with other systems, or when the text is mostly ASCII and the time to transcode matters more than its size.
-
-</div>

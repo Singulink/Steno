@@ -1,5 +1,3 @@
-<div class="article">
-
 # Working with Encoded Values
 
 The bytes of the Steno Encoding (Steno for short) can be compared, sorted, searched by prefix or range, tested for equality, split on line feeds, tabs and spaces, and checked for ASCII text without decoding them. These are properties of the encoding, so they hold for the bytes of every implementation. This page shows each of them with byte arrays in memory, with the .NET reference implementation in C#. A database or a key-value store does the same on the bytes it holds.
@@ -284,5 +282,3 @@ Such a value takes 1 byte per character in Steno, as in UTF-8, but the bytes dif
 - [Encoding in Pieces with .NET](../implementations/dotnet-encoding-in-pieces.md) - The encoder and the decoder, for one value given in pieces.
 - [Trade-offs at a Glance](../comparisons/trade-offs.md) - Size and speed against UTF-8, UTF-16, SCSU, BOCU-1 and compressors.
 - [Specification](../reference/specification.md) - The format, with the argument for each property.
-
-</div>

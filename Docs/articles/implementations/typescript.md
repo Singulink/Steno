@@ -1,5 +1,3 @@
-<div class="article">
-
 # TypeScript
 
 The TypeScript reference implementation of the Steno Encoding is the package `@singulink/steno`: one ES module with type declarations and no runtime dependencies, in scalar JavaScript with fast paths. It uses only standard JavaScript and `Uint8Array`, so it runs unchanged in Node.js 20 and later, Deno, Bun and browsers, and it passes all test vectors of the specification.
@@ -53,5 +51,3 @@ The [README of the TypeScript reference implementation](https://github.com/Singu
 ## API Reference
 
 The [README of the TypeScript reference implementation](https://github.com/Singulink/Steno/blob/main/Source/typescript/README.md) documents its API. [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

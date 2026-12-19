@@ -1,5 +1,3 @@
-<div class="article">
-
 # Steno or SCSU?
 
 **The Steno Encoding (Steno for short) is smaller than SCSU over every group of values measured, and smaller or tied in 552 of the 565 sets of values (one language or text at one length of value); it also keeps the order, the prefixes and one encoding per text, which SCSU does not.** The gap in size is small (SCSU is 0.6% to 7% larger over each group) and largest on short values (21% in Greek at 4 characters). Choose Steno when a store must compare, sort or hash the bytes; SCSU suits text that is stored and read back whole where a Unicode standard is required.
@@ -47,5 +45,3 @@ These follow from the measured sizes and properties; none of them was measured i
 
 - **Choose Steno when** a store keeps the text as values or keys and compares, sorts, prefix-matches or hashes them as bytes.
 - **Choose SCSU when** a system already reads or writes SCSU, or for Amharic or Urdu documents that are stored and read back whole where a general compressor is not an option.
-
-</div>

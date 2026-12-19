@@ -1,5 +1,3 @@
-<div class="article">
-
 # Steno or UTF-16?
 
 **The Steno Encoding (Steno for short) is smaller than UTF-16 over every group of values measured, and in 555 of the 565 sets of values (one language or text at one length of value); for alphabets it is about half the size.** UTF-16 needs no transcoding where strings are UTF-16 in memory, and it is smaller on very short Chinese and Korean values, by up to 10%. Choose Steno for stored text and keys; UTF-16 suits text that stays in the memory of a .NET, Java or JavaScript program.
@@ -46,5 +44,3 @@ These follow from the measured sizes; none of them was measured in a database. T
 
 - **Choose Steno when** a store keeps the text and compares or sorts it as bytes.
 - **Choose UTF-16 when** text stays in the memory of a program whose strings are UTF-16, or when the values are only a few Chinese or Korean characters (UTF-16 is up to 10% smaller on 4-character Chinese values) and no store compares them as bytes.
-
-</div>

@@ -1,5 +1,3 @@
-<div class="article">
-
 # Storing Steno Values
 
 How to put Steno Encoding values into a database or a key-value store, and why the format works the way it does. Everything on this page holds for every implementation; each implementation's page adds what is particular to its language.
@@ -107,5 +105,3 @@ Each language's own stream and charset classes have a few settings to get right 
 
 - [Working with Encoded Values](encoded-values.md) - Sorting, prefix and range queries, composite keys and hashing on the bytes.
 - [Specification](../reference/specification.md) - The exact rules of the format.
-
-</div>

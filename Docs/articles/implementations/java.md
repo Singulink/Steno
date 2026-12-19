@@ -1,5 +1,3 @@
-<div class="article">
-
 # Java
 
 The Java reference implementation of the Steno Encoding is the Maven artifact `com.singulink:steno`, module `com.singulink.steno`. It is scalar Java with word-at-a-time fast paths. It has no runtime dependencies, needs Java 17 or later, and passes all test vectors of the specification.
@@ -62,5 +60,3 @@ The [README of the Java reference implementation](https://github.com/Singulink/S
 ## API Reference
 
 The API reference of the Java reference implementation is on [javadoc.io](https://javadoc.io/doc/com.singulink/steno), available once the package is published. [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

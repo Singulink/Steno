@@ -1,5 +1,3 @@
-<div class="article">
-
 # Steno or BOCU-1?
 
 **BOCU-1 is the closest alternative: like the Steno Encoding (Steno for short), it keeps the order of the text. Steno is 1% to 12% smaller over every group of values measured, and smaller in 506 of the 565 sets of values (one language or text at one length of value).** BOCU-1 is smaller on very short values in six scripts above U+0EFF, by up to 17% at 4 characters. Choose Steno for stored values and keys in many languages; choose BOCU-1 where a system already reads it, or where most values are very short text in those six scripts.
@@ -46,5 +44,3 @@ These follow from the measured sizes; none of them was measured in a database.
 
 - **Choose Steno when** a store keeps text values and keys in many languages and works on them as bytes.
 - **Choose BOCU-1 when** a system already reads BOCU-1, or when most values are very short text in Georgian, Khmer, Burmese, Tibetan, Amharic or polytonic Greek.
-
-</div>

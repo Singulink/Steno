@@ -1,5 +1,3 @@
-<div class="article">
-
 # Singulink Steno Encoding
 
 The **Steno Encoding** is a compact encoding of Unicode text whose bytes sort like the text. It was designed to be the ideal per-value compression encoding for databases and key-value stores, which can sort, compare, range-scan and prefix-match Steno bytes as plain bytes, without decoding them.
@@ -53,5 +51,3 @@ Here are the pages to read next, in order:
 - [Storing Steno Values](articles/start/storing-values.md) - How to integrate the encoding into a store.
 
 Also on this site: the [benchmarks](articles/benchmarks/overview.md) with every measurement, and the [API references](api/index.md) of every implementation. For questions, issues and contributions, use the [Discord server](https://discord.gg/EkQhJFsBu6) and the [GitHub repository](https://github.com/Singulink/Steno).
-
-</div>

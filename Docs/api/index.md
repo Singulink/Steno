@@ -1,5 +1,3 @@
-<div class="article">
-
 # API References
 
 Each implementation of the Steno Encoding has its API reference where developers in its language look for it. The [Implementations](../articles/implementations/overview.md) section has a page on each one, with its package and how to start.
@@ -16,5 +14,3 @@ Each implementation of the Steno Encoding has its API reference where developers
 | TypeScript | `@singulink/steno` | Its [README](https://github.com/Singulink/Steno/blob/main/Source/typescript/README.md) documents the API |
 
 The .NET API is generated with this site: its namespace, `Singulink.Steno`, is in the table of contents of this page.
-
-</div>

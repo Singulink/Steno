@@ -1,5 +1,3 @@
-<div class="article">
-
 # Go
 
 The Go reference implementation of the Steno Encoding is the module `github.com/Singulink/Steno/Source/go`, with the package `steno`. It is portable scalar Go with word-at-a-time fast paths. It uses only the standard library, with no cgo and no `unsafe`, builds with Go 1.22 and later, and passes all test vectors of the specification.
@@ -67,5 +65,3 @@ The [README of the Go reference implementation](https://github.com/Singulink/Ste
 ## API Reference
 
 The API reference of the Go reference implementation is on [pkg.go.dev](https://pkg.go.dev/github.com/Singulink/Steno/Source/go), available once the package is published. [API References](../../api/index.md) lists the API reference of every implementation.
-
-</div>

@@ -1,5 +1,3 @@
-<div class="article">
-
 # Getting Started with .NET
 
 This page installs the .NET reference implementation, the .NET library that implements the Steno Encoding (Steno for short), and goes through the common ways to encode and decode with it: strings, spans, UTF-8 without strings, and streams.
@@ -103,5 +101,3 @@ Since the stream is one value, it must be read from its first byte. To keep many
 - [Working with Encoded Values](../start/encoded-values.md) - Sorting, prefix and range queries, composite keys and hashing on the bytes.
 - [Encoding in Pieces](dotnet-encoding-in-pieces.md) - The encoder and the decoder, for one value given in pieces.
 - [API Documentation](../../api/Singulink.Steno.yml) - Every member of the .NET reference implementation, with its exact guarantees.
-
-</div>
